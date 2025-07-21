@@ -1,0 +1,11 @@
+[project]
+name = "my_mini_app"
+version = "0.1.0"
+description = "Mini Python app"
+authors = [{ name = "Your Name" }]
+
+[tool.setuptools]
+packages = ["my_mini_app"]
+
+[tool.black]
+line-length = 88
